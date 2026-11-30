@@ -1,0 +1,3066 @@
+[
+ {
+  "sample_id": "10000",
+  "snr": "10",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ADF/A1_10000_SNR_10_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_10000_Orig_ADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "10000",
+  "snr": "10",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ABF/A1_10000_SNR_10_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_10000_Orig_ABF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "10000",
+  "snr": "2",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/HAADF/A1_10000_SNR_2_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_10000_Orig_HAADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "10000",
+  "snr": "10",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/HAADF/A1_10000_SNR_10_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_10000_Orig_HAADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "10000",
+  "snr": "5",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/BF/A1_10000_SNR_5_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_10000_Orig_BF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "10000",
+  "snr": "5",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ADF/A1_10000_SNR_5_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_10000_Orig_ADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "10000",
+  "snr": "2",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ADF/A1_10000_SNR_2_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_10000_Orig_ADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "10000",
+  "snr": "2",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/BF/A1_10000_SNR_2_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_10000_Orig_BF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "10000",
+  "snr": "5",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ABF/A1_10000_SNR_5_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_10000_Orig_ABF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "10000",
+  "snr": "2",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ABF/A1_10000_SNR_2_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_10000_Orig_ABF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "10000",
+  "snr": "10",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/BF/A1_10000_SNR_10_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_10000_Orig_BF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "10000",
+  "snr": "5",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/HAADF/A1_10000_SNR_5_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_10000_Orig_HAADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "10050",
+  "snr": "5",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ADF/A1_10050_SNR_5_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_10050_Orig_ADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "10050",
+  "snr": "2",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/BF/A1_10050_SNR_2_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_10050_Orig_BF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "10050",
+  "snr": "5",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/HAADF/A1_10050_SNR_5_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_10050_Orig_HAADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "10050",
+  "snr": "10",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/BF/A1_10050_SNR_10_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_10050_Orig_BF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "10050",
+  "snr": "5",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ABF/A1_10050_SNR_5_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_10050_Orig_ABF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "10050",
+  "snr": "2",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/HAADF/A1_10050_SNR_2_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_10050_Orig_HAADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "10050",
+  "snr": "10",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ADF/A1_10050_SNR_10_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_10050_Orig_ADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "10050",
+  "snr": "10",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ABF/A1_10050_SNR_10_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_10050_Orig_ABF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "10050",
+  "snr": "2",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ADF/A1_10050_SNR_2_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_10050_Orig_ADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "10050",
+  "snr": "10",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/HAADF/A1_10050_SNR_10_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_10050_Orig_HAADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "10050",
+  "snr": "2",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ABF/A1_10050_SNR_2_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_10050_Orig_ABF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "10050",
+  "snr": "5",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/BF/A1_10050_SNR_5_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_10050_Orig_BF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "10100",
+  "snr": "10",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/BF/A1_10100_SNR_10_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_10100_Orig_BF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "10100",
+  "snr": "5",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ABF/A1_10100_SNR_5_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_10100_Orig_ABF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "10100",
+  "snr": "2",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ADF/A1_10100_SNR_2_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_10100_Orig_ADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "10100",
+  "snr": "2",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/HAADF/A1_10100_SNR_2_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_10100_Orig_HAADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "10100",
+  "snr": "2",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ABF/A1_10100_SNR_2_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_10100_Orig_ABF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "10100",
+  "snr": "10",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ADF/A1_10100_SNR_10_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_10100_Orig_ADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "10100",
+  "snr": "5",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ADF/A1_10100_SNR_5_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_10100_Orig_ADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "10100",
+  "snr": "5",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/HAADF/A1_10100_SNR_5_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_10100_Orig_HAADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "10100",
+  "snr": "5",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/BF/A1_10100_SNR_5_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_10100_Orig_BF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "10100",
+  "snr": "10",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ABF/A1_10100_SNR_10_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_10100_Orig_ABF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "10100",
+  "snr": "2",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/BF/A1_10100_SNR_2_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_10100_Orig_BF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "10100",
+  "snr": "10",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/HAADF/A1_10100_SNR_10_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_10100_Orig_HAADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "10150",
+  "snr": "5",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ADF/A1_10150_SNR_5_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_10150_Orig_ADF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "10150",
+  "snr": "2",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ADF/A1_10150_SNR_2_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_10150_Orig_ADF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "10150",
+  "snr": "10",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/HAADF/A1_10150_SNR_10_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_10150_Orig_HAADF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "10150",
+  "snr": "10",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ADF/A1_10150_SNR_10_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_10150_Orig_ADF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "10150",
+  "snr": "5",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ABF/A1_10150_SNR_5_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_10150_Orig_ABF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "10150",
+  "snr": "5",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/BF/A1_10150_SNR_5_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_10150_Orig_BF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "10150",
+  "snr": "2",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ABF/A1_10150_SNR_2_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_10150_Orig_ABF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "10150",
+  "snr": "10",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/BF/A1_10150_SNR_10_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_10150_Orig_BF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "10150",
+  "snr": "2",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/HAADF/A1_10150_SNR_2_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_10150_Orig_HAADF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "10150",
+  "snr": "5",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/HAADF/A1_10150_SNR_5_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_10150_Orig_HAADF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "10150",
+  "snr": "10",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ABF/A1_10150_SNR_10_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_10150_Orig_ABF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "10150",
+  "snr": "2",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/BF/A1_10150_SNR_2_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_10150_Orig_BF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "10344",
+  "snr": "5",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ADF/A1_10344_SNR_5_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_10344_Orig_ADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "10344",
+  "snr": "5",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/BF/A1_10344_SNR_5_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_10344_Orig_BF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "10344",
+  "snr": "5",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/HAADF/A1_10344_SNR_5_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_10344_Orig_HAADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "10344",
+  "snr": "10",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/HAADF/A1_10344_SNR_10_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_10344_Orig_HAADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "10344",
+  "snr": "10",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ADF/A1_10344_SNR_10_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_10344_Orig_ADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "10344",
+  "snr": "5",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ABF/A1_10344_SNR_5_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_10344_Orig_ABF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "10344",
+  "snr": "2",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/BF/A1_10344_SNR_2_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_10344_Orig_BF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "10344",
+  "snr": "2",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/HAADF/A1_10344_SNR_2_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_10344_Orig_HAADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "10344",
+  "snr": "10",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ABF/A1_10344_SNR_10_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_10344_Orig_ABF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "10344",
+  "snr": "2",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ABF/A1_10344_SNR_2_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_10344_Orig_ABF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "10344",
+  "snr": "2",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ADF/A1_10344_SNR_2_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_10344_Orig_ADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "10344",
+  "snr": "10",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/BF/A1_10344_SNR_10_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_10344_Orig_BF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "10486",
+  "snr": "5",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ADF/A1_10486_SNR_5_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_10486_Orig_ADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "10486",
+  "snr": "10",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ABF/A1_10486_SNR_10_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_10486_Orig_ABF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "10486",
+  "snr": "5",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/BF/A1_10486_SNR_5_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_10486_Orig_BF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "10486",
+  "snr": "5",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/HAADF/A1_10486_SNR_5_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_10486_Orig_HAADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "10486",
+  "snr": "10",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ADF/A1_10486_SNR_10_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_10486_Orig_ADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "10486",
+  "snr": "5",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ABF/A1_10486_SNR_5_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_10486_Orig_ABF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "10486",
+  "snr": "10",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/HAADF/A1_10486_SNR_10_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_10486_Orig_HAADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "10486",
+  "snr": "10",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/BF/A1_10486_SNR_10_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_10486_Orig_BF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "10486",
+  "snr": "2",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ABF/A1_10486_SNR_2_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_10486_Orig_ABF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "10486",
+  "snr": "2",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/BF/A1_10486_SNR_2_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_10486_Orig_BF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "10486",
+  "snr": "2",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/HAADF/A1_10486_SNR_2_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_10486_Orig_HAADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "10486",
+  "snr": "2",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ADF/A1_10486_SNR_2_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_10486_Orig_ADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "14370",
+  "snr": "5",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/HAADF/A1_14370_SNR_5_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_14370_Orig_HAADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "14370",
+  "snr": "10",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ABF/A1_14370_SNR_10_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_14370_Orig_ABF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "14370",
+  "snr": "2",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ADF/A1_14370_SNR_2_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_14370_Orig_ADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "14370",
+  "snr": "10",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ADF/A1_14370_SNR_10_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_14370_Orig_ADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "14370",
+  "snr": "2",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/BF/A1_14370_SNR_2_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_14370_Orig_BF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "14370",
+  "snr": "2",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/HAADF/A1_14370_SNR_2_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_14370_Orig_HAADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "14370",
+  "snr": "5",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ABF/A1_14370_SNR_5_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_14370_Orig_ABF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "14370",
+  "snr": "10",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/HAADF/A1_14370_SNR_10_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_14370_Orig_HAADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "14370",
+  "snr": "10",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/BF/A1_14370_SNR_10_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_14370_Orig_BF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "14370",
+  "snr": "2",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ABF/A1_14370_SNR_2_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_14370_Orig_ABF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "14370",
+  "snr": "5",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/BF/A1_14370_SNR_5_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_14370_Orig_BF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "14370",
+  "snr": "5",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ADF/A1_14370_SNR_5_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_14370_Orig_ADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "15446",
+  "snr": "2",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/BF/A1_15446_SNR_2_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_15446_Orig_BF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "15446",
+  "snr": "2",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ADF/A1_15446_SNR_2_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_15446_Orig_ADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "15446",
+  "snr": "5",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ABF/A1_15446_SNR_5_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_15446_Orig_ABF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "15446",
+  "snr": "5",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/HAADF/A1_15446_SNR_5_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_15446_Orig_HAADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "15446",
+  "snr": "2",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/HAADF/A1_15446_SNR_2_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_15446_Orig_HAADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "15446",
+  "snr": "10",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/HAADF/A1_15446_SNR_10_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_15446_Orig_HAADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "15446",
+  "snr": "10",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ADF/A1_15446_SNR_10_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_15446_Orig_ADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "15446",
+  "snr": "2",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ABF/A1_15446_SNR_2_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_15446_Orig_ABF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "15446",
+  "snr": "10",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ABF/A1_15446_SNR_10_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_15446_Orig_ABF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "15446",
+  "snr": "5",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ADF/A1_15446_SNR_5_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_15446_Orig_ADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "15446",
+  "snr": "5",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/BF/A1_15446_SNR_5_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_15446_Orig_BF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "15446",
+  "snr": "10",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/BF/A1_15446_SNR_10_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_15446_Orig_BF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "15521",
+  "snr": "2",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ABF/A1_15521_SNR_2_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_15521_Orig_ABF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "15521",
+  "snr": "10",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ABF/A1_15521_SNR_10_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_15521_Orig_ABF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "15521",
+  "snr": "5",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/HAADF/A1_15521_SNR_5_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_15521_Orig_HAADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "15521",
+  "snr": "2",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ADF/A1_15521_SNR_2_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_15521_Orig_ADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "15521",
+  "snr": "2",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/BF/A1_15521_SNR_2_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_15521_Orig_BF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "15521",
+  "snr": "10",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/HAADF/A1_15521_SNR_10_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_15521_Orig_HAADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "15521",
+  "snr": "2",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/HAADF/A1_15521_SNR_2_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_15521_Orig_HAADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "15521",
+  "snr": "10",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ADF/A1_15521_SNR_10_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_15521_Orig_ADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "15521",
+  "snr": "5",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ABF/A1_15521_SNR_5_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_15521_Orig_ABF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "15521",
+  "snr": "10",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/BF/A1_15521_SNR_10_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_15521_Orig_BF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "15521",
+  "snr": "5",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ADF/A1_15521_SNR_5_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_15521_Orig_ADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "15521",
+  "snr": "5",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/BF/A1_15521_SNR_5_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_15521_Orig_BF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "15704",
+  "snr": "10",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/HAADF/A1_15704_SNR_10_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_15704_Orig_HAADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "15704",
+  "snr": "10",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/BF/A1_15704_SNR_10_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_15704_Orig_BF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "15704",
+  "snr": "10",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ADF/A1_15704_SNR_10_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_15704_Orig_ADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "15704",
+  "snr": "5",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ADF/A1_15704_SNR_5_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_15704_Orig_ADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "15704",
+  "snr": "5",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/BF/A1_15704_SNR_5_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_15704_Orig_BF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "15704",
+  "snr": "2",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/HAADF/A1_15704_SNR_2_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_15704_Orig_HAADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "15704",
+  "snr": "2",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ADF/A1_15704_SNR_2_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_15704_Orig_ADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "15704",
+  "snr": "2",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ABF/A1_15704_SNR_2_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_15704_Orig_ABF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "15704",
+  "snr": "2",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/BF/A1_15704_SNR_2_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_15704_Orig_BF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "15704",
+  "snr": "5",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ABF/A1_15704_SNR_5_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_15704_Orig_ABF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "15704",
+  "snr": "5",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/HAADF/A1_15704_SNR_5_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_15704_Orig_HAADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "15704",
+  "snr": "10",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ABF/A1_15704_SNR_10_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_15704_Orig_ABF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "15859",
+  "snr": "2",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/HAADF/A1_15859_SNR_2_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_15859_Orig_HAADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "15859",
+  "snr": "2",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ABF/A1_15859_SNR_2_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_15859_Orig_ABF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "15859",
+  "snr": "10",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ADF/A1_15859_SNR_10_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_15859_Orig_ADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "15859",
+  "snr": "5",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ABF/A1_15859_SNR_5_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_15859_Orig_ABF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "15859",
+  "snr": "10",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/BF/A1_15859_SNR_10_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_15859_Orig_BF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "15859",
+  "snr": "5",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/HAADF/A1_15859_SNR_5_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_15859_Orig_HAADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "15859",
+  "snr": "2",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ADF/A1_15859_SNR_2_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_15859_Orig_ADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "15859",
+  "snr": "10",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ABF/A1_15859_SNR_10_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_15859_Orig_ABF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "15859",
+  "snr": "5",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/BF/A1_15859_SNR_5_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_15859_Orig_BF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "15859",
+  "snr": "5",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ADF/A1_15859_SNR_5_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_15859_Orig_ADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "15859",
+  "snr": "10",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/HAADF/A1_15859_SNR_10_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_15859_Orig_HAADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "15859",
+  "snr": "2",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/BF/A1_15859_SNR_2_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_15859_Orig_BF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "16393",
+  "snr": "5",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ADF/A1_16393_SNR_5_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_16393_Orig_ADF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "16393",
+  "snr": "5",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/HAADF/A1_16393_SNR_5_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_16393_Orig_HAADF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "16393",
+  "snr": "5",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/BF/A1_16393_SNR_5_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_16393_Orig_BF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "16393",
+  "snr": "2",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/HAADF/A1_16393_SNR_2_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_16393_Orig_HAADF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "16393",
+  "snr": "5",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ABF/A1_16393_SNR_5_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_16393_Orig_ABF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "16393",
+  "snr": "10",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/HAADF/A1_16393_SNR_10_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_16393_Orig_HAADF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "16393",
+  "snr": "2",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ADF/A1_16393_SNR_2_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_16393_Orig_ADF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "16393",
+  "snr": "10",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/BF/A1_16393_SNR_10_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_16393_Orig_BF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "16393",
+  "snr": "2",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/BF/A1_16393_SNR_2_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_16393_Orig_BF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "16393",
+  "snr": "10",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ADF/A1_16393_SNR_10_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_16393_Orig_ADF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "16393",
+  "snr": "2",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ABF/A1_16393_SNR_2_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_16393_Orig_ABF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "16393",
+  "snr": "10",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ABF/A1_16393_SNR_10_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_16393_Orig_ABF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "17055",
+  "snr": "5",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ADF/A1_17055_SNR_5_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_17055_Orig_ADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "17055",
+  "snr": "2",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ABF/A1_17055_SNR_2_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_17055_Orig_ABF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "17055",
+  "snr": "10",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/BF/A1_17055_SNR_10_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_17055_Orig_BF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "17055",
+  "snr": "5",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ABF/A1_17055_SNR_5_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_17055_Orig_ABF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "17055",
+  "snr": "10",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ADF/A1_17055_SNR_10_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_17055_Orig_ADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "17055",
+  "snr": "2",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ADF/A1_17055_SNR_2_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_17055_Orig_ADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "17055",
+  "snr": "10",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/HAADF/A1_17055_SNR_10_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_17055_Orig_HAADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "17055",
+  "snr": "5",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/BF/A1_17055_SNR_5_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_17055_Orig_BF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "17055",
+  "snr": "5",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/HAADF/A1_17055_SNR_5_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_17055_Orig_HAADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "17055",
+  "snr": "2",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/HAADF/A1_17055_SNR_2_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_17055_Orig_HAADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "17055",
+  "snr": "2",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/BF/A1_17055_SNR_2_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_17055_Orig_BF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "17055",
+  "snr": "10",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ABF/A1_17055_SNR_10_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_17055_Orig_ABF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "17643",
+  "snr": "10",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/BF/A1_17643_SNR_10_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_17643_Orig_BF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "17643",
+  "snr": "2",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ADF/A1_17643_SNR_2_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_17643_Orig_ADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "17643",
+  "snr": "2",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/HAADF/A1_17643_SNR_2_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_17643_Orig_HAADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "17643",
+  "snr": "2",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/BF/A1_17643_SNR_2_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_17643_Orig_BF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "17643",
+  "snr": "10",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ABF/A1_17643_SNR_10_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_17643_Orig_ABF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "17643",
+  "snr": "5",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/BF/A1_17643_SNR_5_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_17643_Orig_BF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "17643",
+  "snr": "5",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ABF/A1_17643_SNR_5_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_17643_Orig_ABF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "17643",
+  "snr": "5",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/HAADF/A1_17643_SNR_5_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_17643_Orig_HAADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "17643",
+  "snr": "2",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ABF/A1_17643_SNR_2_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_17643_Orig_ABF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "17643",
+  "snr": "5",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ADF/A1_17643_SNR_5_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_17643_Orig_ADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "17643",
+  "snr": "10",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/HAADF/A1_17643_SNR_10_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_17643_Orig_HAADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "17643",
+  "snr": "10",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ADF/A1_17643_SNR_10_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_17643_Orig_ADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "17893",
+  "snr": "2",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/BF/A1_17893_SNR_2_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_17893_Orig_BF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "17893",
+  "snr": "5",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ABF/A1_17893_SNR_5_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_17893_Orig_ABF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "17893",
+  "snr": "10",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/HAADF/A1_17893_SNR_10_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_17893_Orig_HAADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "17893",
+  "snr": "5",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/BF/A1_17893_SNR_5_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_17893_Orig_BF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "17893",
+  "snr": "10",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ADF/A1_17893_SNR_10_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_17893_Orig_ADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "17893",
+  "snr": "10",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/BF/A1_17893_SNR_10_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_17893_Orig_BF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "17893",
+  "snr": "2",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ABF/A1_17893_SNR_2_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_17893_Orig_ABF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "17893",
+  "snr": "2",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ADF/A1_17893_SNR_2_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_17893_Orig_ADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "17893",
+  "snr": "5",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ADF/A1_17893_SNR_5_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_17893_Orig_ADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "17893",
+  "snr": "10",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ABF/A1_17893_SNR_10_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_17893_Orig_ABF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "17893",
+  "snr": "2",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/HAADF/A1_17893_SNR_2_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_17893_Orig_HAADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "17893",
+  "snr": "5",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/HAADF/A1_17893_SNR_5_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_17893_Orig_HAADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "18555",
+  "snr": "5",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/BF/A1_18555_SNR_5_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_18555_Orig_BF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "18555",
+  "snr": "5",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ABF/A1_18555_SNR_5_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_18555_Orig_ABF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "18555",
+  "snr": "2",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ADF/A1_18555_SNR_2_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_18555_Orig_ADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "18555",
+  "snr": "2",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/BF/A1_18555_SNR_2_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_18555_Orig_BF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "18555",
+  "snr": "5",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ADF/A1_18555_SNR_5_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_18555_Orig_ADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "18555",
+  "snr": "10",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/BF/A1_18555_SNR_10_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_18555_Orig_BF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "18555",
+  "snr": "10",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ADF/A1_18555_SNR_10_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_18555_Orig_ADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "18555",
+  "snr": "10",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/HAADF/A1_18555_SNR_10_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_18555_Orig_HAADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "18555",
+  "snr": "5",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/HAADF/A1_18555_SNR_5_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_18555_Orig_HAADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "18555",
+  "snr": "2",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/HAADF/A1_18555_SNR_2_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_18555_Orig_HAADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "18555",
+  "snr": "2",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ABF/A1_18555_SNR_2_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_18555_Orig_ABF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "18555",
+  "snr": "10",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ABF/A1_18555_SNR_10_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_18555_Orig_ABF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "18950",
+  "snr": "10",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/HAADF/A1_18950_SNR_10_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_18950_Orig_HAADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "18950",
+  "snr": "5",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ADF/A1_18950_SNR_5_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_18950_Orig_ADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "18950",
+  "snr": "2",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ADF/A1_18950_SNR_2_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_18950_Orig_ADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "18950",
+  "snr": "5",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/HAADF/A1_18950_SNR_5_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_18950_Orig_HAADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "18950",
+  "snr": "10",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ABF/A1_18950_SNR_10_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_18950_Orig_ABF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "18950",
+  "snr": "10",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/BF/A1_18950_SNR_10_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_18950_Orig_BF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "18950",
+  "snr": "2",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ABF/A1_18950_SNR_2_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_18950_Orig_ABF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "18950",
+  "snr": "2",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/HAADF/A1_18950_SNR_2_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_18950_Orig_HAADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "18950",
+  "snr": "10",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ADF/A1_18950_SNR_10_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_18950_Orig_ADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "18950",
+  "snr": "2",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/BF/A1_18950_SNR_2_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_18950_Orig_BF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "18950",
+  "snr": "5",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ABF/A1_18950_SNR_5_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_18950_Orig_ABF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "18950",
+  "snr": "5",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/BF/A1_18950_SNR_5_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_18950_Orig_BF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "19581",
+  "snr": "2",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ABF/A1_19581_SNR_2_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_19581_Orig_ABF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "19581",
+  "snr": "10",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/HAADF/A1_19581_SNR_10_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_19581_Orig_HAADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "19581",
+  "snr": "10",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ADF/A1_19581_SNR_10_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_19581_Orig_ADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "19581",
+  "snr": "2",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/HAADF/A1_19581_SNR_2_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_19581_Orig_HAADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "19581",
+  "snr": "5",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/BF/A1_19581_SNR_5_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_19581_Orig_BF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "19581",
+  "snr": "2",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ADF/A1_19581_SNR_2_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_19581_Orig_ADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "19581",
+  "snr": "5",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ADF/A1_19581_SNR_5_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_19581_Orig_ADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "19581",
+  "snr": "10",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ABF/A1_19581_SNR_10_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_19581_Orig_ABF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "19581",
+  "snr": "10",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/BF/A1_19581_SNR_10_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_19581_Orig_BF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "19581",
+  "snr": "2",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/BF/A1_19581_SNR_2_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_19581_Orig_BF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "19581",
+  "snr": "5",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/HAADF/A1_19581_SNR_5_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_19581_Orig_HAADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "19581",
+  "snr": "5",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ABF/A1_19581_SNR_5_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_19581_Orig_ABF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "217",
+  "snr": "5",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ABF/A1_217_SNR_5_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_217_Orig_ABF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "217",
+  "snr": "10",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ABF/A1_217_SNR_10_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_217_Orig_ABF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "217",
+  "snr": "2",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/BF/A1_217_SNR_2_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_217_Orig_BF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "217",
+  "snr": "10",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/HAADF/A1_217_SNR_10_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_217_Orig_HAADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "217",
+  "snr": "10",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ADF/A1_217_SNR_10_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_217_Orig_ADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "217",
+  "snr": "5",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/BF/A1_217_SNR_5_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_217_Orig_BF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "217",
+  "snr": "10",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/BF/A1_217_SNR_10_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_217_Orig_BF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "217",
+  "snr": "2",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/HAADF/A1_217_SNR_2_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_217_Orig_HAADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "217",
+  "snr": "2",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ABF/A1_217_SNR_2_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_217_Orig_ABF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "217",
+  "snr": "5",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/HAADF/A1_217_SNR_5_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_217_Orig_HAADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "217",
+  "snr": "2",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ADF/A1_217_SNR_2_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_217_Orig_ADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "217",
+  "snr": "5",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ADF/A1_217_SNR_5_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_217_Orig_ADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "2204",
+  "snr": "5",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ABF/A1_2204_SNR_5_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_2204_Orig_ABF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "2204",
+  "snr": "2",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ABF/A1_2204_SNR_2_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_2204_Orig_ABF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "2204",
+  "snr": "5",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/BF/A1_2204_SNR_5_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_2204_Orig_BF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "2204",
+  "snr": "5",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/HAADF/A1_2204_SNR_5_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_2204_Orig_HAADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "2204",
+  "snr": "10",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ABF/A1_2204_SNR_10_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_2204_Orig_ABF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "2204",
+  "snr": "2",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ADF/A1_2204_SNR_2_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_2204_Orig_ADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "2204",
+  "snr": "5",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ADF/A1_2204_SNR_5_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_2204_Orig_ADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "2204",
+  "snr": "2",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/HAADF/A1_2204_SNR_2_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_2204_Orig_HAADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "2204",
+  "snr": "10",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/BF/A1_2204_SNR_10_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_2204_Orig_BF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "2204",
+  "snr": "10",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/HAADF/A1_2204_SNR_10_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_2204_Orig_HAADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "2204",
+  "snr": "2",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/BF/A1_2204_SNR_2_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_2204_Orig_BF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "2204",
+  "snr": "10",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ADF/A1_2204_SNR_10_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_2204_Orig_ADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "297",
+  "snr": "5",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/HAADF/A1_297_SNR_5_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_297_Orig_HAADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "297",
+  "snr": "5",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ADF/A1_297_SNR_5_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_297_Orig_ADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "297",
+  "snr": "10",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ABF/A1_297_SNR_10_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_297_Orig_ABF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "297",
+  "snr": "10",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ADF/A1_297_SNR_10_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_297_Orig_ADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "297",
+  "snr": "5",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/BF/A1_297_SNR_5_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_297_Orig_BF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "297",
+  "snr": "2",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ADF/A1_297_SNR_2_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_297_Orig_ADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "297",
+  "snr": "10",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/BF/A1_297_SNR_10_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_297_Orig_BF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "297",
+  "snr": "10",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/HAADF/A1_297_SNR_10_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_297_Orig_HAADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "297",
+  "snr": "2",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/BF/A1_297_SNR_2_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_297_Orig_BF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "297",
+  "snr": "2",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/HAADF/A1_297_SNR_2_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_297_Orig_HAADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "297",
+  "snr": "5",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ABF/A1_297_SNR_5_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_297_Orig_ABF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "297",
+  "snr": "2",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ABF/A1_297_SNR_2_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_297_Orig_ABF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "3973",
+  "snr": "2",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/BF/A1_3973_SNR_2_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_3973_Orig_BF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "3973",
+  "snr": "2",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/HAADF/A1_3973_SNR_2_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_3973_Orig_HAADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "3973",
+  "snr": "5",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/HAADF/A1_3973_SNR_5_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_3973_Orig_HAADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "3973",
+  "snr": "5",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ABF/A1_3973_SNR_5_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_3973_Orig_ABF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "3973",
+  "snr": "5",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/BF/A1_3973_SNR_5_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_3973_Orig_BF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "3973",
+  "snr": "5",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ADF/A1_3973_SNR_5_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_3973_Orig_ADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "3973",
+  "snr": "10",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ADF/A1_3973_SNR_10_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_3973_Orig_ADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "3973",
+  "snr": "2",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ADF/A1_3973_SNR_2_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_3973_Orig_ADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "3973",
+  "snr": "10",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ABF/A1_3973_SNR_10_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_3973_Orig_ABF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "3973",
+  "snr": "10",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/HAADF/A1_3973_SNR_10_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_3973_Orig_HAADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "3973",
+  "snr": "2",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ABF/A1_3973_SNR_2_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_3973_Orig_ABF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "3973",
+  "snr": "10",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/BF/A1_3973_SNR_10_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_3973_Orig_BF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "4116",
+  "snr": "2",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ADF/A1_4116_SNR_2_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_4116_Orig_ADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "4116",
+  "snr": "2",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ABF/A1_4116_SNR_2_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_4116_Orig_ABF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "4116",
+  "snr": "5",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ADF/A1_4116_SNR_5_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_4116_Orig_ADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "4116",
+  "snr": "10",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ADF/A1_4116_SNR_10_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_4116_Orig_ADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "4116",
+  "snr": "5",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ABF/A1_4116_SNR_5_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_4116_Orig_ABF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "4116",
+  "snr": "2",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/HAADF/A1_4116_SNR_2_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_4116_Orig_HAADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "4116",
+  "snr": "5",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/BF/A1_4116_SNR_5_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_4116_Orig_BF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "4116",
+  "snr": "2",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/BF/A1_4116_SNR_2_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_4116_Orig_BF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "4116",
+  "snr": "5",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/HAADF/A1_4116_SNR_5_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_4116_Orig_HAADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "4116",
+  "snr": "10",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/HAADF/A1_4116_SNR_10_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_4116_Orig_HAADF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "4116",
+  "snr": "10",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/BF/A1_4116_SNR_10_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_4116_Orig_BF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "4116",
+  "snr": "10",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ABF/A1_4116_SNR_10_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_4116_Orig_ABF.png",
+  "prompt": "Remove acquisition noise from this image and recover a clean reference micrograph."
+ },
+ {
+  "sample_id": "4663",
+  "snr": "5",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ABF/A1_4663_SNR_5_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_4663_Orig_ABF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "4663",
+  "snr": "10",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ADF/A1_4663_SNR_10_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_4663_Orig_ADF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "4663",
+  "snr": "5",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ADF/A1_4663_SNR_5_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_4663_Orig_ADF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "4663",
+  "snr": "10",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/HAADF/A1_4663_SNR_10_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_4663_Orig_HAADF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "4663",
+  "snr": "5",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/BF/A1_4663_SNR_5_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_4663_Orig_BF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "4663",
+  "snr": "10",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ABF/A1_4663_SNR_10_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_4663_Orig_ABF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "4663",
+  "snr": "2",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/BF/A1_4663_SNR_2_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_4663_Orig_BF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "4663",
+  "snr": "2",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ADF/A1_4663_SNR_2_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_4663_Orig_ADF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "4663",
+  "snr": "2",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ABF/A1_4663_SNR_2_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_4663_Orig_ABF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "4663",
+  "snr": "10",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/BF/A1_4663_SNR_10_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_4663_Orig_BF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "4663",
+  "snr": "5",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/HAADF/A1_4663_SNR_5_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_4663_Orig_HAADF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "4663",
+  "snr": "2",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/HAADF/A1_4663_SNR_2_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_4663_Orig_HAADF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "5410",
+  "snr": "5",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ABF/A1_5410_SNR_5_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_5410_Orig_ABF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "5410",
+  "snr": "5",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/HAADF/A1_5410_SNR_5_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_5410_Orig_HAADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "5410",
+  "snr": "2",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ABF/A1_5410_SNR_2_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_5410_Orig_ABF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "5410",
+  "snr": "10",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/BF/A1_5410_SNR_10_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_5410_Orig_BF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "5410",
+  "snr": "2",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/HAADF/A1_5410_SNR_2_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_5410_Orig_HAADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "5410",
+  "snr": "5",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/BF/A1_5410_SNR_5_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_5410_Orig_BF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "5410",
+  "snr": "10",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ADF/A1_5410_SNR_10_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_5410_Orig_ADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "5410",
+  "snr": "10",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ABF/A1_5410_SNR_10_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_5410_Orig_ABF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "5410",
+  "snr": "10",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/HAADF/A1_5410_SNR_10_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_5410_Orig_HAADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "5410",
+  "snr": "2",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ADF/A1_5410_SNR_2_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_5410_Orig_ADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "5410",
+  "snr": "5",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ADF/A1_5410_SNR_5_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_5410_Orig_ADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "5410",
+  "snr": "2",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/BF/A1_5410_SNR_2_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_5410_Orig_BF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "5608",
+  "snr": "10",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ABF/A1_5608_SNR_10_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_5608_Orig_ABF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "5608",
+  "snr": "2",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/BF/A1_5608_SNR_2_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_5608_Orig_BF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "5608",
+  "snr": "10",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/BF/A1_5608_SNR_10_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_5608_Orig_BF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "5608",
+  "snr": "2",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/HAADF/A1_5608_SNR_2_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_5608_Orig_HAADF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "5608",
+  "snr": "2",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ABF/A1_5608_SNR_2_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_5608_Orig_ABF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "5608",
+  "snr": "5",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/HAADF/A1_5608_SNR_5_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_5608_Orig_HAADF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "5608",
+  "snr": "10",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/HAADF/A1_5608_SNR_10_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_5608_Orig_HAADF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "5608",
+  "snr": "10",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ADF/A1_5608_SNR_10_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_5608_Orig_ADF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "5608",
+  "snr": "2",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ADF/A1_5608_SNR_2_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_5608_Orig_ADF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "5608",
+  "snr": "5",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/BF/A1_5608_SNR_5_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_5608_Orig_BF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "5608",
+  "snr": "5",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ABF/A1_5608_SNR_5_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_5608_Orig_ABF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "5608",
+  "snr": "5",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ADF/A1_5608_SNR_5_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_5608_Orig_ADF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "5949",
+  "snr": "2",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/BF/A1_5949_SNR_2_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_5949_Orig_BF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "5949",
+  "snr": "10",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/HAADF/A1_5949_SNR_10_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_5949_Orig_HAADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "5949",
+  "snr": "10",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/BF/A1_5949_SNR_10_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_5949_Orig_BF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "5949",
+  "snr": "10",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ABF/A1_5949_SNR_10_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_5949_Orig_ABF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "5949",
+  "snr": "5",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/HAADF/A1_5949_SNR_5_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_5949_Orig_HAADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "5949",
+  "snr": "2",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ABF/A1_5949_SNR_2_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_5949_Orig_ABF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "5949",
+  "snr": "2",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ADF/A1_5949_SNR_2_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_5949_Orig_ADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "5949",
+  "snr": "5",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ABF/A1_5949_SNR_5_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_5949_Orig_ABF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "5949",
+  "snr": "5",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/BF/A1_5949_SNR_5_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_5949_Orig_BF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "5949",
+  "snr": "5",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ADF/A1_5949_SNR_5_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_5949_Orig_ADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "5949",
+  "snr": "2",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/HAADF/A1_5949_SNR_2_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_5949_Orig_HAADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "5949",
+  "snr": "10",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ADF/A1_5949_SNR_10_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_5949_Orig_ADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "6305",
+  "snr": "10",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/BF/A1_6305_SNR_10_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_6305_Orig_BF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "6305",
+  "snr": "5",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/HAADF/A1_6305_SNR_5_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_6305_Orig_HAADF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "6305",
+  "snr": "10",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ADF/A1_6305_SNR_10_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_6305_Orig_ADF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "6305",
+  "snr": "5",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ADF/A1_6305_SNR_5_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_6305_Orig_ADF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "6305",
+  "snr": "5",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ABF/A1_6305_SNR_5_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_6305_Orig_ABF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "6305",
+  "snr": "10",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ABF/A1_6305_SNR_10_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_6305_Orig_ABF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "6305",
+  "snr": "10",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/HAADF/A1_6305_SNR_10_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_6305_Orig_HAADF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "6305",
+  "snr": "2",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ADF/A1_6305_SNR_2_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_6305_Orig_ADF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "6305",
+  "snr": "5",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/BF/A1_6305_SNR_5_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_6305_Orig_BF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "6305",
+  "snr": "2",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ABF/A1_6305_SNR_2_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_6305_Orig_ABF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "6305",
+  "snr": "2",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/BF/A1_6305_SNR_2_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_6305_Orig_BF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "6305",
+  "snr": "2",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/HAADF/A1_6305_SNR_2_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_6305_Orig_HAADF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "7718",
+  "snr": "2",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ADF/A1_7718_SNR_2_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_7718_Orig_ADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "7718",
+  "snr": "10",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/BF/A1_7718_SNR_10_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_7718_Orig_BF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "7718",
+  "snr": "5",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/HAADF/A1_7718_SNR_5_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_7718_Orig_HAADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "7718",
+  "snr": "10",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ADF/A1_7718_SNR_10_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_7718_Orig_ADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "7718",
+  "snr": "2",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/BF/A1_7718_SNR_2_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_7718_Orig_BF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "7718",
+  "snr": "5",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ADF/A1_7718_SNR_5_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_7718_Orig_ADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "7718",
+  "snr": "2",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ABF/A1_7718_SNR_2_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_7718_Orig_ABF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "7718",
+  "snr": "10",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/HAADF/A1_7718_SNR_10_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_7718_Orig_HAADF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "7718",
+  "snr": "5",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/BF/A1_7718_SNR_5_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_7718_Orig_BF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "7718",
+  "snr": "5",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ABF/A1_7718_SNR_5_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_7718_Orig_ABF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "7718",
+  "snr": "10",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ABF/A1_7718_SNR_10_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_7718_Orig_ABF.png",
+  "prompt": "Denoise this STEM micrograph while preserving atomic lattice contrast and edges."
+ },
+ {
+  "sample_id": "8110",
+  "snr": "5",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/BF/A1_8110_SNR_5_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_8110_Orig_BF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "8110",
+  "snr": "5",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/HAADF/A1_8110_SNR_5_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_8110_Orig_HAADF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "8110",
+  "snr": "5",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ABF/A1_8110_SNR_5_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_8110_Orig_ABF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "8110",
+  "snr": "2",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/HAADF/A1_8110_SNR_2_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_8110_Orig_HAADF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "8110",
+  "snr": "10",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ABF/A1_8110_SNR_10_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_8110_Orig_ABF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "8110",
+  "snr": "10",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/BF/A1_8110_SNR_10_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_8110_Orig_BF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "8110",
+  "snr": "2",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ADF/A1_8110_SNR_2_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_8110_Orig_ADF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "8110",
+  "snr": "5",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ADF/A1_8110_SNR_5_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_8110_Orig_ADF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "8110",
+  "snr": "2",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ABF/A1_8110_SNR_2_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_8110_Orig_ABF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "8110",
+  "snr": "10",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ADF/A1_8110_SNR_10_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_8110_Orig_ADF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "8110",
+  "snr": "10",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/HAADF/A1_8110_SNR_10_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_8110_Orig_HAADF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "8110",
+  "snr": "2",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/BF/A1_8110_SNR_2_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_8110_Orig_BF.png",
+  "prompt": "Restore this low-SNR electron microscopy image to a high-SNR, structurally faithful image."
+ },
+ {
+  "sample_id": "9306",
+  "snr": "2",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/HAADF/A1_9306_SNR_2_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_9306_Orig_HAADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "9306",
+  "snr": "2",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/BF/A1_9306_SNR_2_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_9306_Orig_BF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "9306",
+  "snr": "2",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ABF/A1_9306_SNR_2_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_9306_Orig_ABF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "9306",
+  "snr": "5",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/HAADF/A1_9306_SNR_5_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_9306_Orig_HAADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "9306",
+  "snr": "2",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ADF/A1_9306_SNR_2_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_9306_Orig_ADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "9306",
+  "snr": "10",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ABF/A1_9306_SNR_10_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_9306_Orig_ABF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "9306",
+  "snr": "10",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ADF/A1_9306_SNR_10_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_9306_Orig_ADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "9306",
+  "snr": "5",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ADF/A1_9306_SNR_5_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_9306_Orig_ADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "9306",
+  "snr": "10",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/BF/A1_9306_SNR_10_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_9306_Orig_BF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "9306",
+  "snr": "5",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/BF/A1_9306_SNR_5_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_9306_Orig_BF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "9306",
+  "snr": "10",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/HAADF/A1_9306_SNR_10_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_9306_Orig_HAADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "9306",
+  "snr": "5",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ABF/A1_9306_SNR_5_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_9306_Orig_ABF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "9612",
+  "snr": "5",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ABF/A1_9612_SNR_5_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_9612_Orig_ABF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "9612",
+  "snr": "5",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/HAADF/A1_9612_SNR_5_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_9612_Orig_HAADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "9612",
+  "snr": "10",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/BF/A1_9612_SNR_10_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_9612_Orig_BF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "9612",
+  "snr": "10",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/HAADF/A1_9612_SNR_10_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_9612_Orig_HAADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "9612",
+  "snr": "5",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/BF/A1_9612_SNR_5_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_9612_Orig_BF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "9612",
+  "snr": "2",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ABF/A1_9612_SNR_2_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_9612_Orig_ABF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "9612",
+  "snr": "10",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ADF/A1_9612_SNR_10_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_9612_Orig_ADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "9612",
+  "snr": "2",
+  "mode": "HAADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/HAADF/A1_9612_SNR_2_HAADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/HAADF/A1_9612_Orig_HAADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "9612",
+  "snr": "10",
+  "mode": "ABF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_10/ABF/A1_9612_SNR_10_ABF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ABF/A1_9612_Orig_ABF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "9612",
+  "snr": "2",
+  "mode": "BF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/BF/A1_9612_SNR_2_BF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/BF/A1_9612_Orig_BF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "9612",
+  "snr": "5",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_5/ADF/A1_9612_SNR_5_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_9612_Orig_ADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ },
+ {
+  "sample_id": "9612",
+  "snr": "2",
+  "mode": "ADF",
+  "noisy": "g2_denoise/val_raw/A2Images_SNR_2/ADF/A1_9612_SNR_2_ADF.png",
+  "clean": "g2_denoise/val_raw/A2Original_Images/ADF/A1_9612_Orig_ADF.png",
+  "prompt": "Enhance the signal-to-noise ratio of this electron microscopy image without blurring fine structure."
+ }
+]

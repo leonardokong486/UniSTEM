@@ -1,0 +1,14 @@
+# G2 EM denoise / restoration — image editing SFT only
+unified_edit:
+  dataset_names:
+  - sem_g2_denoise
+  image_transform_args:
+    image_stride: 16
+    max_image_size: 512
+    min_image_size: 256
+  # Gen-only SFT (visual_und=False): skip ViT tokens to save GPU memory.
+  need_vit_cond: false
+  is_mandatory: true
+  num_used_data:
+  - 608
+  weight: 1

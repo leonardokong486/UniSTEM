@@ -1,0 +1,19 @@
+# evaluation outputs
+runs/
+*-runs/
+
+# downloaded weights / benchmark (README §3: provide via env vars)
+model/
+bench_full/
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# editors / os
+.DS_Store
+*.swp
+.idea/
+.vscode/

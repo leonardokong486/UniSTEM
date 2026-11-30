@@ -1,0 +1,18 @@
+# U2 crystal structure prediction — VLM SFT (structure JSON)
+vlm_sft:
+  dataset_names:
+  - sem_u2_structure
+  image_transform_args:
+    image_stride: 14
+    max_image_size: 980
+    min_image_size: 256
+    max_pixels: 2007040
+  frame_sampler_args:
+    max_num_frames: 12
+    min_num_frames: 8
+  is_mandatory: true
+  shuffle_lines: true
+  shuffle_seed: 0
+  num_used_data:
+  - 83347
+  weight: 1

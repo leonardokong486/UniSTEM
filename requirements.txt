@@ -1,0 +1,28 @@
+# UniSTEM evaluation release — Python dependencies
+#
+# The evaluation code itself needs the standard library, numpy/Pillow/scipy/
+# scikit-image for the metric layer (which reads PNGs), and the BAGEL stack for the
+# validators (which run the model).
+#
+# transformers is pinned: BAGEL relies on 4.x APIs that 5.x removed
+# (config.pad_token_id being the first to break).  If your image ships 5.x,
+# install 4.49 into an isolated directory and point UNISTEM_DEPS at its parent;
+# scripts/env.sh prepends it to PYTHONPATH.
+transformers==4.49.0
+tokenizers>=0.20,<0.22
+
+# model + numeric stack (torch is provided by the container image; keep it
+# unpinned here so the release does not fight the CUDA build you already have)
+torch>=2.4
+numpy>=1.26,<3
+Pillow>=10.0
+scipy>=1.11
+scikit-image==0.25.2
+safetensors>=0.4.3
+accelerate>=0.33
+einops>=0.7
+sentencepiece>=0.2.0
+PyYAML>=6.0
+
+# BAGEL's own training/inference stack: install $BAGEL_ROOT/requirements.txt as
+# well — it lists the exact versions the upstream repository was validated with.
